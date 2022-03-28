@@ -1,4 +1,4 @@
-* [Home](https://github.com/HandsFree/HandsFree/wiki)
-* [Getting Started](https://github.com/HandsFree/HandsFree/wiki/Getting-Started)
-* [How it Works](https://github.com/HandsFree/HandsFree/wiki/How-it-Works)
-* [Project Setup](https://github.com/HandsFree/HandsFree/wiki/ProjectSetup)
+* [Home](https://github.com/Bernardrouhi/HandsFree/wiki)
+* [Getting Started](https://github.com/Bernardrouhi/HandsFree/wiki/Getting-Started)
+* [How it Works](https://github.com/Bernardrouhi/HandsFree/wiki/How-it-Works)
+* [Project Setup](https://github.com/Bernardrouhi/HandsFree/wiki/ProjectSetup)
