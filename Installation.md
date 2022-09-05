@@ -8,10 +8,8 @@
 ### Edit Mode
 
 ```python
-import HandsFree.main as main
-hfp_file = "D:\projects\MyProject.hfp"
-app = main.editMode(hfp_path=hfp_file)
-app.show()
+import HandFree.main as HF
+HF_APP = HF.launchHandFree(projectfile="", edit=True)
 ```
 
 > **Note:** Edit mode gives ability to the users to edit/save the project file.
@@ -19,10 +17,8 @@ app.show()
 ### View Mode
 
 ```python
-import HandsFree.main as main
-hfp_file = "D:\projects\MyProject.hfp"
-app = main.viewMode(hfp_path=hfp_file)
-app.show()
+import HandFree.main as HF
+HF_APP = HF.launchHandFree(projectfile="D:\projects\Sample\SampleProject.hfp", edit=False)
 ```
 
 > **Note:** View mode take away ability of editing/saving the project file.
